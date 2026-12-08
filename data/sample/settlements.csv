@@ -1,0 +1,6 @@
+settlement_id,mpan,contact_email,region,kwh,imbalance_gbp,settled_at
+SET-1001,1900029384721,ops@northgrid.example,se,412.5,18.40,2024-03-01T10:00:00Z
+SET-1001,1900029384721,ops@northgrid.example,SE,412.5,18.40,2024-03-01T10:00:00Z
+SET-1002,1900088177002,billing@Example.COM,nw,880.00,-4.25,01/04/2024 09:15
+SET-1003,,bad-email,ny,-15,abc,not-a-date
+SET-1004,1900011122334,cara@retailer.example,ldn,3400.00,92.10,2024-04-02T12:00:00Z
